@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 245" width="900" height="245">
+  <defs>
+    <radialGradient id="centerCardGlow" cx="50%" cy="62%" r="62%">
+      <stop offset="0%" stop-color="#769A7B" stop-opacity="0.46"/>
+      <stop offset="55%" stop-color="#2D4432" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0E0E0E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="outerHalo" cx="50%" cy="55%" r="50%">
+      <stop offset="0%" stop-color="#6F8F72" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#080808" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .serif { font-family: 'Didot', 'Bodoni MT', 'Playfair Display', Georgia, serif; font-style: italic; }
+      @keyframes auraPulse {
+        0%, 100% { opacity: 0.65; }
+        50% { opacity: 1; }
+      }
+      .aura { animation: auraPulse 5.2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Ambient Outer Glow Behind Center Card -->
+  <ellipse class="aura" cx="450" cy="130" rx="220" ry="115" fill="url(#outerHalo)"/>
+
+  <!-- LEFT CARD: FOCUS -->
+  <g>
+    <rect x="20" y="18" width="268" height="208" rx="16" fill="#0C0C0C" stroke="#222222" stroke-width="1"/>
+    <!-- Micro Top Pills -->
+    <circle cx="42" cy="38" r="7" fill="#141414" stroke="#282828"/>
+    <circle cx="62" cy="38" r="7" fill="#141414" stroke="#282828"/>
+    <circle cx="82" cy="38" r="7" fill="#141414" stroke="#282828"/>
+
+    <!-- Emblem -->
+    <circle cx="154" cy="76" r="20" fill="#141715" stroke="#2A2F2B"/>
+    <text x="154" y="82" text-anchor="middle" class="serif" font-size="16" fill="#9EB6A2">01</text>
+
+    <text x="154" y="118" text-anchor="middle" class="sans" font-size="15" font-weight="600" fill="#EAEAEA">Design &amp; Systems</text>
+    <text x="154" y="135" text-anchor="middle" class="sans" font-size="11" fill="#6F7470">@craft</text>
+    <text x="154" y="158" text-anchor="middle" class="sans" font-size="11.5" fill="#8D928E">Focused on clean architecture,</text>
+    <text x="154" y="174" text-anchor="middle" class="sans" font-size="11.5" fill="#8D928E">minimal interfaces &amp; clarity.</text>
+
+    <!-- Bottom Stat Pills -->
+    <rect x="52" y="190" width="90" height="22" rx="11" fill="#131313" stroke="#252525"/>
+    <text x="97" y="205" text-anchor="middle" class="sans" font-size="10" fill="#9FA5A0">UI / Systems</text>
+    <rect x="150" y="190" width="106" height="22" rx="11" fill="#131313" stroke="#252525"/>
+    <text x="203" y="205" text-anchor="middle" class="sans" font-size="10" fill="#9FA5A0">First Principles</text>
+  </g>
+
+  <!-- CENTER CARD: FEATURED PROFILE (SAGE AMBIENT GLOW) -->
+  <g>
+    <rect x="316" y="12" width="268" height="220" rx="16" fill="#0D100E" stroke="#36483A" stroke-width="1.2"/>
+    <rect class="aura" x="316" y="12" width="268" height="220" rx="16" fill="url(#centerCardGlow)"/>
+
+    <!-- Micro Top Pills -->
+    <circle cx="338" cy="34" r="7" fill="#18211A" stroke="#36483A"/>
+    <circle cx="358" cy="34" r="7" fill="#18211A" stroke="#36483A"/>
+    <circle cx="378" cy="34" r="7" fill="#18211A" stroke="#36483A"/>
+
+    <!-- Monogram Avatar -->
+    <circle cx="450" cy="74" r="23" fill="#162118" stroke="#6F8F72" stroke-width="1.2"/>
+    <text x="450" y="81" text-anchor="middle" class="serif" font-size="19" fill="#E6F0E7">as</text>
+
+    <text x="450" y="118" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#FFFFFF">Amritansh Singh</text>
+    <text x="450" y="136" text-anchor="middle" class="sans" font-size="11" fill="#B5C9B8">Lucknow, Uttar Pradesh, India</text>
+    <text x="450" y="160" text-anchor="middle" class="sans" font-size="11.5" fill="#D2DDD4">Building structured digital products,</text>
+    <text x="450" y="176" text-anchor="middle" class="sans" font-size="11.5" fill="#D2DDD4">research tools &amp; visual workflows.</text>
+
+    <!-- Bottom Pills -->
+    <rect x="342" y="194" width="92" height="23" rx="11.5" fill="#131B15" stroke="#3D5242"/>
+    <text x="388" y="209" text-anchor="middle" class="sans" font-size="10" fill="#D4E2D6">● Available</text>
+    <rect x="442" y="194" width="116" height="23" rx="11.5" fill="#131B15" stroke="#3D5242"/>
+    <text x="500" y="209" text-anchor="middle" class="sans" font-size="10" fill="#D4E2D6">UTC+5:30 · IST</text>
+  </g>
+
+  <!-- RIGHT CARD: TOOLKIT -->
+  <g>
+    <rect x="612" y="18" width="268" height="208" rx="16" fill="#0C0C0C" stroke="#222222" stroke-width="1"/>
+    <!-- Micro Top Pills -->
+    <circle cx="634" cy="38" r="7" fill="#141414" stroke="#282828"/>
+    <circle cx="654" cy="38" r="7" fill="#141414" stroke="#282828"/>
+    <circle cx="674" cy="38" r="7" fill="#141414" stroke="#282828"/>
+
+    <!-- Emblem -->
+    <circle cx="746" cy="76" r="20" fill="#141715" stroke="#2A2F2B"/>
+    <text x="746" y="82" text-anchor="middle" class="serif" font-size="16" fill="#9EB6A2">03</text>
+
+    <text x="746" y="118" text-anchor="middle" class="sans" font-size="15" font-weight="600" fill="#EAEAEA">Toolkit &amp; Stack</text>
+    <text x="746" y="135" text-anchor="middle" class="sans" font-size="11" fill="#6F7470">@stack</text>
+    <text x="746" y="158" text-anchor="middle" class="sans" font-size="11.5" fill="#8D928E">Python, Git, Figma, Markdown</text>
+    <text x="746" y="174" text-anchor="middle" class="sans" font-size="11.5" fill="#8D928E">&amp; AI-assisted workflows.</text>
+
+    <!-- Bottom Stat Pills -->
+    <rect x="646" y="190" width="60" height="22" rx="11" fill="#131313" stroke="#252525"/>
+    <text x="676" y="205" text-anchor="middle" class="sans" font-size="10" fill="#9FA5A0">Python</text>
+    <rect x="714" y="190" width="60" height="22" rx="11" fill="#131313" stroke="#252525"/>
+    <text x="744" y="205" text-anchor="middle" class="sans" font-size="10" fill="#9FA5A0">Figma</text>
+    <rect x="782" y="190" width="64" height="22" rx="11" fill="#131313" stroke="#252525"/>
+    <text x="814" y="205" text-anchor="middle" class="sans" font-size="10" fill="#9FA5A0">Git / AI</text>
+  </g>
+</svg>
