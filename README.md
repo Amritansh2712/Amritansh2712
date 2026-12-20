@@ -23,9 +23,9 @@
 
 | Project | Overview | Stack | Status |
 | :--- | :--- | :--- | :--- |
-| **[Project Alpha](https://github.com/YOUR_USERNAME/project-alpha)** | Minimalist system architecture or flagship build | `Python` · `Design` | `Active` |
-| **[Project Beta](https://github.com/YOUR_USERNAME/project-beta)** | Research workbook, interface kit, or workflow utility | `Figma` · `Markdown` | `In Progress` |
-| **[Project Gamma](https://github.com/YOUR_USERNAME/project-gamma)** | Experimental tool or curated knowledge repository | `Git` · `AI` | `Archived` |
+| **[Project Alpha](https://github.com/Amritansh2712/project-alpha)** | Minimalist system architecture or flagship build | `Python` · `Design` | `Active` |
+| **[Project Beta](https://github.com/Amritansh2712/project-beta)** | Research workbook, interface kit, or workflow utility | `Figma` · `Markdown` | `In Progress` |
+| **[Project Gamma](https://github.com/Amritansh2712/project-gamma)** | Experimental tool or curated knowledge repository | `Git` · `AI` | `Archived` |
 
 <br />
 
