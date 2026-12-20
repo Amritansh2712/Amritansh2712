@@ -34,15 +34,9 @@
 <div align="center">
 
 <img height="162" src="https://github-readme-stats.vercel.app/api?username=Amritansh2712&show_icons=true&hide_title=false&bg_color=0A0A0A&border_color=222222&title_color=E5E5E5&text_color=8A8F8B&icon_color=8FA893&border_radius=14" alt="GitHub Stats" />
-<img height="162" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amritansh2712&layout=compact&bg_color=0A0A0A&border_color=222222&title_color=E5E5E5&text_color=8A8F8B&border_radius=14" alt="Top Languages" />
+<img height="162" src="https://streak-stats.demolab.com?user=Amritansh2712&background=0A0A0A&border=222222&stroke=222222&ring=8FA893&fire=9EB6A2&currStreakNum=E5E5E5&sideNums=E5E5E5&currStreakLabel=8FA893&sideLabels=8A8F8B&dates=6F7470&border_radius=14" alt="GitHub Streak" />
 
 <br /><br />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Amritansh2712&bg_color=0A0A0A&color=8A8F8B&line=8FA893&point=E5E5E5&area=true&area_color=2A3E2F&radius=14&custom_title=Contribution%20Pulse" alt="Contribution Activity Graph" />
-
-<br /><br />
-
-<!-- Clickable Contact Banner with Rotating Seal -->
 <a href="mailto:iamritansh@cloud.com">
   <img src="assets/footer.svg" width="100%" alt="Get in touch with Amritansh Singh" />
 </a>
